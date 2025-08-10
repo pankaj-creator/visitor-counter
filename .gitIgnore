@@ -1,0 +1,4 @@
+# .gitignore file for a Node.js project
+node_modules/
+npm-debug.log
+yarn-error.log
